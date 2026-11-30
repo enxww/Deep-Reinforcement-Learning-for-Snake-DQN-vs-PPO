@@ -1,0 +1,11 @@
+gymnasium>=0.29
+imageio
+ipython
+jupyterlab
+matplotlib
+numpy
+pandas
+pillow
+reportlab
+stable-baselines3>=2.3.0
+torch

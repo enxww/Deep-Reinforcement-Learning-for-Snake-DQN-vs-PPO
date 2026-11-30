@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Training outputs
+models/
+outputs/
+results/
+figures/
+*.pt
+*.pth
+*.zip.tmp
